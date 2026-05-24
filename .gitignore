@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+*.app/
+build/
+dist/
+*.log
+*.swiftpm/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# Local-only
+config.local.*
